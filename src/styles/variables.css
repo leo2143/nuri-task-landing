@@ -1,0 +1,98 @@
+
+:root {
+  /* ---------------------------------------------------------------------------
+     PALETA
+     ------------------------------------------------------------------------ */
+  --color-fondo: #002f39; /* fondo general de la página */
+  --color-celeste: #75bdc9; /* color de marca: navbar, títulos del hero, CTA */
+  --color-celeste-texto: #003844; /* texto sobre superficies celestes */
+  --color-verde: #2f9685; /* acciones principales y texto de reseñas */
+  --color-verde-fuerte: #24776a; /* estado hover de las acciones */
+  --color-crema: #f7f6f2; /* panel de contenido y texto sobre fondo oscuro */
+  --color-hueso: #f1f3f2; /* tarjetas claras (FAQ) y títulos sobre celeste */
+  --color-marron: #3a251d; /* títulos sobre el panel crema */
+  --color-marron-claro: #edcbb1; /* detalles de la mascota */
+  --color-riel: #d9d9d9; /* fondo de la barra de progreso */
+  --color-texto: #000; /* preguntas del acordeón */
+  --color-blanco: #fff;
+
+  /* Superficies semánticas */
+  --superficie-oscura: var(--color-fondo);
+  --superficie-clara: var(--color-crema);
+  --superficie-tarjeta: var(--color-crema);
+  --superficie-acento: var(--color-celeste);
+
+  /* ---------------------------------------------------------------------------
+     TIPOGRAFÍA
+     ------------------------------------------------------------------------ */
+  --fuente-titulo: 'Montserrat Alternates', system-ui, 'Segoe UI', sans-serif;
+  --fuente-texto: 'Nunito Sans', system-ui, 'Segoe UI', sans-serif;
+
+  --peso-medio: 500;
+  --peso-semi: 600;
+  --peso-bold: 700;
+  --peso-extra: 800;
+
+  --texto-xs: 0.75rem; /* 12px · CTA del navbar mobile */
+  --texto-sm: 1rem; /* 16px · menú lateral y preguntas en mobile */
+  --texto-base: 1.25rem; /* 20px · párrafos */
+  --texto-md: 1.5rem; /* 24px · enlaces del navbar y preguntas */
+  --texto-lg: 2rem; /* 32px · marca y títulos de sección en mobile */
+  --texto-xl: 2.25rem; /* 36px · título de preguntas frecuentes */
+  --texto-2xl: 2.5rem; /* 40px · títulos de sección en desktop */
+  --texto-3xl: 3rem; /* 48px · título del CTA final */
+
+  --interlineado: 1.4;
+  --interlineado-titulo: 1.15;
+
+  /* ---------------------------------------------------------------------------
+     ESPACIADO · escala de 4px
+     ------------------------------------------------------------------------ */
+  --esp-1: 0.25rem;
+  --esp-2: 0.5rem;
+  --esp-3: 0.75rem;
+  --esp-4: 1rem;
+  --esp-5: 1.5rem;
+  --esp-6: 2rem;
+  --esp-7: 3rem;
+  --esp-8: 4rem;
+  --esp-9: 6rem;
+  --esp-10: 8rem;
+
+  /* Ritmo vertical de las secciones (se agranda en desktop) */
+  --seccion-y: var(--esp-8);
+
+  /* ---------------------------------------------------------------------------
+     FORMAS
+     ------------------------------------------------------------------------ */
+  --radio-panel: 60px; /* panel crema y caja del CTA final */
+  --radio-tarjeta: 70px; /* tarjetas de reseñas */
+  --radio-faq: 26px; /* tarjeta de preguntas frecuentes */
+  --radio-menu: 16px; /* filas del menú lateral */
+  --radio-pastilla: 200px; /* navbar y barra de progreso */
+  /* El botón de marca es redondo a la izquierda y suave a la derecha */
+  --radio-boton: 100px;
+
+  --sombra-celeste: 0 4px 11px 0 var(--color-celeste);
+
+  /* ---------------------------------------------------------------------------
+     MEDIDAS DE COMPONENTES
+     ------------------------------------------------------------------------ */
+   --ancho-contenido: 1178px;
+  /* Distancia entre el borde de la pantalla y el contenido del `.container`.*/
+  --margen-lateral: max(1.25rem, calc((100vw - var(--ancho-contenido)) / 2 + 1.5rem));
+  --alto-navbar: 74px; /* barra completa en mobile */
+  --boton-ancho: 244px;
+  --boton-alto: 60px;
+  --logo-ancho: 46px; /* isotipo en mobile */
+
+  --transicion: 200ms ease;
+}
+
+@media (min-width: 992px) {
+  :root {
+    --seccion-y: var(--esp-9);
+    --alto-navbar: 70px;
+    --logo-ancho: 142px;
+  }
+}

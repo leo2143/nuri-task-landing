@@ -1,0 +1,26 @@
+{
+  "name": "Nuri Task",
+  "short_name": "Nuri Task",
+  "description": "Organiza tus tareas, metas y hábitos junto a Nuri, tu mascota virtual.",
+  "lang": "es",
+  "theme_color": "#002f39",
+  "background_color": "#002f39",
+  "icons": [
+    {
+      "src": "/favicon/android-chrome-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/favicon/android-chrome-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "/favicon/maskable_icon.png",
+      "sizes": "787x787",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

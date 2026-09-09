@@ -1,0 +1,11 @@
+/* =============================================================================
+   NURI TASK · LANDING PAGE
+   Punto de entrada de los estilos. El orden importa: los tokens primero y los
+   estilos más específicos al final.
+   Esta hoja se carga después de Bootstrap para poder sobrescribir sus valores.
+   ========================================================================== */
+
+@import './styles/variables.css';
+@import './styles/base.css';
+@import './styles/componentes.css';
+@import './styles/secciones.css';
