@@ -33,6 +33,12 @@
   min-height: 27px;
 }
 
+.cabecera {
+  position: sticky;
+  top: 0;
+  z-index: 1030;
+}
+
 .cabecera__navbar {
   padding: 0;
   background-color: var(--color-celeste);
@@ -87,12 +93,15 @@
 }
 
 @media (min-width: 992px) {
+
   .cabecera__navbar {
     padding-top: 5.375rem;
     background-color: transparent;
+    pointer-events: none;
   }
 
   .cabecera__barra {
+    pointer-events: auto;
     max-width: 65.3125rem;
     padding-inline: 5.3125rem 0.4375rem;
     margin-left: 5rem;
@@ -179,6 +188,7 @@
   display: flex;
   flex-direction: column;
   padding-top: var(--esp-7);
+  padding-bottom: 0;
   overflow-x: hidden;
 }
 
@@ -214,9 +224,9 @@
 }
 
 .menu-lateral__mascota {
-  width: 222px;
+  width: 192px;
   max-width: 70%;
-  aspect-ratio: 222 / 302;
+  aspect-ratio: 126 / 114;
   margin-top: auto;
   margin-inline: auto;
 }

@@ -6,12 +6,17 @@
 
 html {
   scroll-behavior: smooth;
-  scroll-padding-top: var(--esp-6);
-  overflow-x: hidden;
+  overflow-x: clip;
+}
+
+@media (min-width: 992px) {
+  html {
+    scroll-padding-top: calc(var(--esp-5) + var(--alto-navbar) + var(--esp-6));
+  }
 }
 
 body {
-  overflow-x: hidden;
+  overflow-x: clip;
   background-color: var(--superficie-oscura);
   color: var(--color-crema);
   font-family: var(--fuente-texto);

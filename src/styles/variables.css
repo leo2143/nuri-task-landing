@@ -58,8 +58,6 @@
   --esp-8: 4rem;
   --esp-9: 6rem;
   --esp-10: 8rem;
-
-  /* Ritmo vertical de las secciones (se agranda en desktop) */
   --seccion-y: var(--esp-8);
 
   /* ---------------------------------------------------------------------------
