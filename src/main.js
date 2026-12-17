@@ -20,3 +20,14 @@ if (menuPrincipal) {
     bootstrap.Offcanvas.getOrCreateInstance(menuPrincipal).hide();
   });
 }
+
+const cabecera = document.querySelector('.cabecera');
+
+if (cabecera) {
+  const actualizarCabecera = () => {
+    cabecera.classList.toggle('cabecera--desplazada', window.scrollY > 0);
+  };
+
+  actualizarCabecera();
+  window.addEventListener('scroll', actualizarCabecera, { passive: true });
+}
