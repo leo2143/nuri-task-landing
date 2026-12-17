@@ -151,6 +151,40 @@
   .cabecera__acciones-movil {
     display: none;
   }
+
+  /* Al scrollear: fondo de marca, menos aire arriba y barra centrada */
+  .cabecera__navbar {
+    transition:
+      padding-top var(--transicion),
+      margin-bottom var(--transicion),
+      background-color var(--transicion);
+  }
+
+  /*
+   * El margen compensa lo que baja el padding: la cabecera ocupa siempre el mismo alto,
+   * así el contenido no se corre y el scroll no rebota entre los dos estados.
+   */
+  .cabecera--desplazada .cabecera__navbar {
+    padding-top: 2.375rem;
+    margin-bottom: calc(5.375rem - 2.375rem);
+    background-color: var(--color-celeste);
+  }
+
+  .cabecera--desplazada .cabecera__navbar > .cabecera__contenedor {
+    display: flex;
+    justify-content: center;
+  }
+
+  /* El margen izquierdo deja lugar al logo, así el conjunto logo + barra queda centrado */
+  .cabecera--desplazada .cabecera__barra {
+    flex: 1 1 auto;
+  }
+}
+
+@media (min-width: 992px) and (prefers-reduced-motion: reduce) {
+  .cabecera__navbar {
+    transition: none;
+  }
 }
 
 .menu-lateral {
